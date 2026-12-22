@@ -51,6 +51,6 @@ I built a banking alliance and pay-later integrations at work.
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=flat-square&logo=hubspot&logoColor=white)
-![Clay](https://img.shields.io/badge/Clay-111111?style=flat-square)
+![Clay](https://img.shields.io/badge/Clay-2563EB?style=flat-square)
 ![Apollo](https://img.shields.io/badge/Apollo-311C87?style=flat-square)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
