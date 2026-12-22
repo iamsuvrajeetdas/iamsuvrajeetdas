@@ -4,6 +4,8 @@ I build small AI-powered tools and ship them. I work with Claude Code, Next.js, 
 
 ## What I've built
 
+Every project here is a working prototype. For the Vision Hack ones, we shipped them even though the brief was only an ideation phase.
+
 | Project | What it does |
 |---|---|
 | [wc26-crew-calendar](https://github.com/iamsuvrajeetdas/wc26-crew-calendar) | Puts World Cup 2026 matches in your friends' Google Calendars, with lineups before kickoff and the live score in the title. Runs on a $0 stack. |
